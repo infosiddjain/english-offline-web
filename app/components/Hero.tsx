@@ -6,17 +6,13 @@ import { Download, ShieldCheck, WifiOff, CheckCircle2, ArrowRight, Flame, BookOp
 import { appStats } from '../data/appData';
 import Logo from './Logo';
 
-interface HeroProps {
-  onOpenPrivacy?: () => void;
-}
-
 const TIMELINE = [
   { label: 'Past', hi: 'भूतकाल', en: 'I played', hin: 'मैंने खेला' },
   { label: 'Present', hi: 'वर्तमान', en: 'I play', hin: 'मैं खेलता हूँ' },
   { label: 'Future', hi: 'भविष्य', en: 'I will play', hin: 'मैं खेलूँगा' },
 ];
 
-export default function Hero({ onOpenPrivacy }: HeroProps) {
+export default function Hero() {
   return (
     <section id="overview" className="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden">
       {/* Soft brand glows */}
@@ -62,7 +58,7 @@ export default function Hero({ onOpenPrivacy }: HeroProps) {
 
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 pt-3">
               <a
-                href={appStats.playStoreDevUrl}
+                href={appStats.playStoreAppUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-7 py-3.5 text-sm font-bold text-ivory bg-burgundy rounded-full shadow-lg shadow-burgundy/25 hover:bg-burgundy-dark active:scale-[0.98] transition-all duration-200"
@@ -82,7 +78,7 @@ export default function Hero({ onOpenPrivacy }: HeroProps) {
 
             <div className="pt-1 flex flex-wrap items-center justify-center lg:justify-start gap-x-3 gap-y-1 text-xs text-walnut/80">
               <span className="whitespace-nowrap">
-                Created by <strong className="text-walnut-deep">{appStats.developerName}</strong>
+                Developed by <strong className="text-walnut-deep">{appStats.developerName}</strong>
               </span>
               <span>•</span>
               <span className="text-bronze-dark font-semibold whitespace-nowrap">Version {appStats.version}</span>
@@ -110,9 +106,9 @@ export default function Hero({ onOpenPrivacy }: HeroProps) {
 
                 <div className="bg-burgundy rounded-2xl p-4 space-y-1.5 text-left">
                   <div className="text-[10px] text-ivory/80 font-bold uppercase tracking-wider">Word of the day · आज का शब्द</div>
-                  <h4 className="font-serif text-2xl font-bold text-ivory">Diligent</h4>
-                  <div className="text-sm font-semibold text-bronze font-hindi">मेहनती</div>
-                  <p className="text-xs text-ivory/85 leading-snug">Showing care and effort in work or duties.</p>
+                  <h4 className="font-serif text-2xl font-bold text-ivory">Persevere</h4>
+                  <div className="text-sm font-semibold text-bronze font-hindi">दृढ़ रहना</div>
+                  <p className="text-xs text-ivory/85 leading-snug">Keep trying steadily even when something is difficult.</p>
                 </div>
 
                 <div className="rounded-2xl border border-line p-4">

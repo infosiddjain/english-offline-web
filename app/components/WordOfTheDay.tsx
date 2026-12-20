@@ -1,8 +1,8 @@
 'use client';
 
 import React, { useState } from 'react';
-import { Sparkles, RefreshCw, Volume2, Bookmark, CheckCircle, ArrowRight } from 'lucide-react';
-import { vocabularyWords, VocabWord } from '../data/appData';
+import { Sparkles, RefreshCw, Volume2, Bookmark, CheckCircle } from 'lucide-react';
+import { vocabularyWords, VocabWord, appStats } from '../data/appData';
 
 export default function WordOfTheDay() {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -29,7 +29,7 @@ export default function WordOfTheDay() {
           <div>
             <div className="flex items-center gap-2 text-xs font-bold text-bronze-dark uppercase tracking-wider mb-1">
               <Sparkles className="w-4 h-4 text-bronze-dark" />
-              <span>Interactive Featured Feature</span>
+              <span>Featured Vocabulary</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-serif font-semibold text-walnut-deep">
               Daily Vocabulary Builder
@@ -74,7 +74,7 @@ export default function WordOfTheDay() {
 
               {/* Definition */}
               <p className="text-sm sm:text-base text-walnut-deep leading-relaxed font-medium">
-                "{currentWord.meaning}"
+                &ldquo;{currentWord.meaning}&rdquo;
               </p>
 
               {/* Sample Sentence Box */}
@@ -83,7 +83,7 @@ export default function WordOfTheDay() {
                   Real-World Sentence Example:
                 </div>
                 <div className="text-xs sm:text-sm text-bronze italic font-sans leading-normal">
-                  "{currentWord.example}"
+                  &ldquo;{currentWord.example}&rdquo;
                 </div>
               </div>
 
@@ -108,7 +108,7 @@ export default function WordOfTheDay() {
                   Daily Vocabulary Practice
                 </div>
                 <p className="text-[11px] text-walnut/80 leading-tight">
-                  English Offline includes 150+ words like this, each with Hindi examples, stored 100% locally on your phone.
+                  English Offline includes {appStats.vocabularyCount}+ words like this, each with Hindi examples, stored 100% locally on your phone.
                 </p>
                 <button
                   onClick={handleCopyExample}

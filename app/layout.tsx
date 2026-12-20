@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Fraunces, Plus_Jakarta_Sans, Noto_Sans_Devanagari } from "next/font/google";
 import "./globals.css";
+import { appStats, socialLinks } from "./data/appData";
 
 const fraunces = Fraunces({
   variable: "--font-fraunces",
@@ -24,8 +25,9 @@ export const viewport: Viewport = {
 };
 
 const SITE_URL = "https://english-offline.vercel.app";
-const DEVELOPER_URL = "https://portfolio-five-brown-mafnjkhjpf.vercel.app/";
-const PLAY_STORE_URL = "https://play.google.com/store/apps/developer?id=Siddharth+Gauri";
+const DEVELOPER_URL = appStats.portfolioUrl;
+const PLAY_STORE_APP_URL = appStats.playStoreAppUrl;
+const PLAY_STORE_DEV_URL = appStats.playStoreDevUrl;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -105,9 +107,17 @@ export const metadata: Metadata = {
 const developer = {
   "@type": "Person",
   "@id": `${SITE_URL}/#developer`,
-  "name": "Siddharth Gauri",
+  "name": appStats.developerName,
+  "email": appStats.developerEmail,
   "url": DEVELOPER_URL,
-  "sameAs": [DEVELOPER_URL, PLAY_STORE_URL],
+  "sameAs": [
+    DEVELOPER_URL,
+    PLAY_STORE_DEV_URL,
+    socialLinks.x,
+    socialLinks.linkedin,
+    socialLinks.facebook,
+    socialLinks.instagram,
+  ],
 };
 
 const jsonLd = {
@@ -140,7 +150,7 @@ const jsonLd = {
       "author": { "@id": `${SITE_URL}/#developer` },
       "image": `${SITE_URL}/logo.png`,
       "screenshot": `${SITE_URL}/og-image.png`,
-      "downloadUrl": PLAY_STORE_URL,
+      "downloadUrl": PLAY_STORE_APP_URL,
     },
   ],
 };

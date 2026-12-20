@@ -31,7 +31,7 @@ export default function Home() {
       {/* Core Features Overview */}
       <Features />
 
-      {/* Interactive 10k+ Concept Search Library */}
+      {/* Interactive Concept Search Library */}
       <ConceptExplorer />
 
       {/* Course Levels Overview */}

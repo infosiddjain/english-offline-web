@@ -2,13 +2,10 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { WifiOff, ShieldCheck, Flame, BookOpen, Ban, Sparkles, CheckCircle2 } from 'lucide-react';
+import { WifiOff, ShieldCheck, Flame, BookOpen, Ban, Sparkles } from 'lucide-react';
+import { appStats } from '../data/appData';
 
-interface FeaturesProps {
-  onOpenPrivacy?: () => void;
-}
-
-export default function Features({ onOpenPrivacy }: FeaturesProps) {
+export default function Features() {
   const featureList = [
     {
       icon: WifiOff,
@@ -42,7 +39,7 @@ export default function Features({ onOpenPrivacy }: FeaturesProps) {
       icon: Sparkles,
       color: 'text-bronze',
       bg: 'bg-bronze-soft border-bronze/30',
-      title: '300+ Concept Library',
+      title: `${appStats.totalOfflineConcepts}+ Concept Library`,
       description: 'Comprehensive repository of Definite/Indefinite Articles, Perfect Tenses, Prepositions, Modal Verbs, Idioms, and Common Error fixes.',
     },
     {
@@ -68,7 +65,7 @@ export default function Features({ onOpenPrivacy }: FeaturesProps) {
             Why Learners Choose English Offline
           </h2>
           <p className="text-walnut text-sm sm:text-base leading-relaxed">
-            Unlike web-dependent apps, English Offline puts the entire dictionary, grammar engine, and exercise suite straight into your phone's storage.
+            Unlike web-dependent apps, English Offline puts the entire dictionary, grammar engine, and exercise suite straight into your phone&apos;s storage.
           </p>
         </div>
 

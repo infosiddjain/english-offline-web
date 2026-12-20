@@ -1,8 +1,8 @@
 'use client';
 
 import React, { useState, useMemo } from 'react';
-import { Search, Filter, BookOpen, CheckCircle, Lightbulb, AlertTriangle, Sparkles } from 'lucide-react';
-import { conceptLibrarySamples, ConceptItem, appStats } from '../data/appData';
+import { Search, Filter, BookOpen, Lightbulb, AlertTriangle, Sparkles } from 'lucide-react';
+import { conceptLibrarySamples, appStats } from '../data/appData';
 
 export default function ConceptExplorer() {
   const [searchTerm, setSearchTerm] = useState('');
@@ -53,7 +53,7 @@ export default function ConceptExplorer() {
             <span>Interactive Concept Engine Preview</span>
           </div>
           <h2 className="text-[1.75rem] leading-tight sm:text-4xl font-serif font-semibold text-walnut-deep tracking-tight">
-            Explore 300+ Offline Concepts & Rules
+            Explore {appStats.totalOfflineConcepts}+ Offline Concepts & Rules
           </h2>
           <p className="text-walnut text-sm sm:text-base leading-relaxed">
             Try the live interactive offline search below. In the mobile app, every single concept, rule, idiom, and daily spoken phrase is instantly searchable without an active internet connection.
@@ -168,7 +168,7 @@ export default function ConceptExplorer() {
           <div className="text-center py-12 bg-ivory border border-line rounded-2xl max-w-xl mx-auto">
             <Search className="w-8 h-8 text-walnut/60 mx-auto mb-2" />
             <p className="text-sm font-semibold text-walnut">No matching concepts found in preview.</p>
-            <p className="text-xs text-walnut/60 mt-1">Try searching "Grammar", "Articles", "Diligent" or clear filters.</p>
+            <p className="text-xs text-walnut/60 mt-1">Try searching &quot;Grammar&quot;, &quot;Articles&quot;, &quot;Concise&quot; or clear filters.</p>
           </div>
         )}
 

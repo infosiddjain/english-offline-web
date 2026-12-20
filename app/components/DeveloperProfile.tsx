@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Logo from './Logo';
-import { UserCheck, Globe, Mail, Store, Code, Sparkles, ExternalLink } from 'lucide-react';
+import { Globe, Mail, Store, Code, Sparkles, ExternalLink } from 'lucide-react';
 import { appStats } from '../data/appData';
 
 export default function DeveloperProfile() {

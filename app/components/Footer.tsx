@@ -2,23 +2,20 @@
 
 import React from 'react';
 import Logo from './Logo';
+import SocialIcons from './SocialIcons';
 import Link from 'next/link';
-import { ShieldCheck, Download, Heart, ExternalLink, Globe, Mail } from 'lucide-react';
+import { ShieldCheck, Download, ExternalLink, Globe } from 'lucide-react';
 import { appStats } from '../data/appData';
 
-interface FooterProps {
-  onOpenPrivacy?: () => void;
-}
-
-export default function Footer({ onOpenPrivacy }: FooterProps) {
+export default function Footer() {
   return (
     <footer className="bg-ivory border-t border-line pt-16 pb-12 text-walnut/80 text-xs">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-        
+
         {/* Top Grid */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
-          
-          {/* Brand Info */}
+
+          {/* Brand Info & Follow Us */}
           <div className="md:col-span-5 space-y-4">
             <div className="flex items-center gap-3">
               <Logo size={40} />
@@ -36,6 +33,11 @@ export default function Footer({ onOpenPrivacy }: FooterProps) {
               <ShieldCheck className="w-4 h-4" />
               <span>100% Local Privacy Guarantee</span>
             </div>
+
+            <div className="pt-2 space-y-2.5">
+              <h4 className="font-bold text-walnut-deep text-sm">Follow Us</h4>
+              <SocialIcons />
+            </div>
           </div>
 
           {/* Quick Navigation Links */}
@@ -44,6 +46,9 @@ export default function Footer({ onOpenPrivacy }: FooterProps) {
             <ul className="space-y-2">
               <li>
                 <Link href="/#overview" className="hover:text-burgundy transition-colors">App Overview</Link>
+              </li>
+              <li>
+                <Link href="/about" className="hover:text-burgundy transition-colors">About Us</Link>
               </li>
               <li>
                 <Link href="/dictionary" className="hover:text-burgundy transition-colors">English ↔ Hindi Dictionary</Link>
@@ -64,9 +69,6 @@ export default function Footer({ onOpenPrivacy }: FooterProps) {
                 <Link href="/#levels" className="hover:text-burgundy transition-colors">Course Levels</Link>
               </li>
               <li>
-                <Link href="/#developer" className="hover:text-burgundy transition-colors">Developer Profile</Link>
-              </li>
-              <li>
                 <Link href="/contact" className="hover:text-burgundy transition-colors">Contact Us</Link>
               </li>
               <li>
@@ -79,13 +81,13 @@ export default function Footer({ onOpenPrivacy }: FooterProps) {
 
           {/* Developer & App Store */}
           <div className="md:col-span-4 space-y-4">
-            <h4 className="font-bold text-walnut-deep text-sm">Developer & Downloads</h4>
+            <h4 className="font-bold text-walnut-deep text-sm">Developer &amp; Downloads</h4>
             <p className="text-xs text-walnut/80 leading-relaxed">
-              Created with passion by <strong className="text-walnut-deep">Siddharth Gauri</strong>.
+              Download the Android app on Google Play or explore the developer portfolio.
             </p>
             <div className="space-y-2">
               <a
-                href={appStats.playStoreDevUrl}
+                href={appStats.playStoreAppUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-burgundy text-ivory font-bold text-xs shadow-md hover:scale-105 transition-transform"
@@ -111,18 +113,23 @@ export default function Footer({ onOpenPrivacy }: FooterProps) {
         {/* Bottom Copyright Row */}
         <div className="pt-8 border-t border-line flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left text-walnut/60 text-[11px]">
           <div>
-            © {new Date().getFullYear()} English Offline. Created by Siddharth Gauri. All rights reserved.
+            © {new Date().getFullYear()} English Offline. Developed by{' '}
+            <a
+              href={appStats.portfolioUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-walnut-deep hover:text-burgundy transition-colors"
+            >
+              {appStats.developerName}
+            </a>
+            . All rights reserved.
           </div>
-          <div className="flex items-center gap-4 font-medium">
-            <Link href="/privacy" className="hover:text-walnut">
-              Privacy Policy
-            </Link>
+          <div className="flex items-center gap-3 font-medium">
+            <a href={`mailto:${appStats.developerEmail}`} className="hover:text-walnut transition-colors">
+              {appStats.developerEmail}
+            </a>
             <span>•</span>
-            <Link href="/contact" className="hover:text-walnut">
-              Contact
-            </Link>
-            <span>•</span>
-            <span className="text-success">100% Free & Offline</span>
+            <span className="text-success">100% Free &amp; Offline</span>
           </div>
         </div>
 

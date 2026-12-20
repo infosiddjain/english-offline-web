@@ -2,15 +2,11 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Menu, X, ShieldCheck, Download, Layers, GraduationCap, Mail, Languages, MessageCircle, Feather } from 'lucide-react';
+import { Menu, X, ShieldCheck, Download, Layers, GraduationCap, Mail, Languages, MessageCircle, Feather, Info } from 'lucide-react';
 import { appStats } from '../data/appData';
 import Logo from './Logo';
 
-interface NavbarProps {
-  onOpenPrivacy?: () => void;
-}
-
-export default function Navbar({ onOpenPrivacy }: NavbarProps) {
+export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -30,6 +26,7 @@ export default function Navbar({ onOpenPrivacy }: NavbarProps) {
     { name: 'Poems', href: '/poems', icon: Feather },
     { name: 'Features', href: '/#features', icon: ShieldCheck },
     { name: 'Levels', href: '/#levels', icon: Layers },
+    { name: 'About', href: '/about', icon: Info },
     { name: 'Contact', href: '/contact', icon: Mail },
   ];
 
@@ -72,7 +69,7 @@ export default function Navbar({ onOpenPrivacy }: NavbarProps) {
           {/* Desktop CTA Button */}
           <div className="hidden sm:flex items-center gap-3 ml-auto xl:ml-0 shrink-0">
             <a
-              href={appStats.playStoreDevUrl}
+              href={appStats.playStoreAppUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2 text-xs font-bold text-ivory bg-burgundy rounded-full shadow-md shadow-burgundy/20 hover:bg-burgundy-dark active:scale-95 transition-all duration-200"
@@ -85,7 +82,7 @@ export default function Navbar({ onOpenPrivacy }: NavbarProps) {
           {/* Mobile Menu Button */}
           <div className="flex xl:hidden items-center gap-2">
             <a
-              href={appStats.playStoreDevUrl}
+              href={appStats.playStoreAppUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="p-2 text-ivory bg-burgundy rounded-lg sm:hidden"
@@ -124,10 +121,7 @@ export default function Navbar({ onOpenPrivacy }: NavbarProps) {
           })}
           <Link
             href="/privacy"
-            onClick={() => {
-              setMobileMenuOpen(false);
-              if (onOpenPrivacy) onOpenPrivacy();
-            }}
+            onClick={() => setMobileMenuOpen(false)}
             className="w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-semibold text-success hover:bg-success-soft transition-colors text-left"
           >
             <ShieldCheck className="w-4 h-4" />
@@ -135,7 +129,7 @@ export default function Navbar({ onOpenPrivacy }: NavbarProps) {
           </Link>
           <div className="pt-3">
             <a
-              href={appStats.playStoreDevUrl}
+              href={appStats.playStoreAppUrl}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMobileMenuOpen(false)}

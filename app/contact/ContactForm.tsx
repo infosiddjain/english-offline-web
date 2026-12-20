@@ -127,7 +127,7 @@ export default function ContactForm() {
           />
         </Field>
         <Field label="Phone" hint="फ़ोन · optional" error={errorFor('phone')} htmlFor="phone">
-          <input type="tel" autoComplete="tel" inputMode="tel" maxLength={20} placeholder="+91 98765 43210" {...fieldProps('phone')} />
+          <input type="tel" autoComplete="tel" inputMode="tel" maxLength={20} placeholder="Enter a phone number" {...fieldProps('phone')} />
         </Field>
         <Field label="Topic" hint="विषय" required error={errorFor('topic')} htmlFor="topic">
           <select {...fieldProps('topic')} className={`${fieldProps('topic').className} appearance-none`}>
