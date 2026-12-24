@@ -1,7 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { conversationLevels } from './data/conversations';
-
-const SITE_URL = 'https://english-offline.vercel.app';
+import { SITE_URL } from './data/site';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

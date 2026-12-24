@@ -42,7 +42,7 @@ export default function Navbar() {
           <Link href="/" className="flex items-center gap-3 group">
             <Logo size={40} className="group-hover:scale-105 transition-transform duration-200" />
             <div className="flex flex-col">
-              <span className="font-serif font-semibold text-lg text-walnut-deep tracking-tight leading-tight">
+              <span className="font-serif font-semibold text-lg text-walnut-deep tracking-tight leading-tight whitespace-nowrap">
                 English Offline
               </span>
               <span className="text-xs text-bronze-dark font-medium font-hindi">अंग्रेज़ी सीखें, हिंदी में</span>
@@ -57,9 +57,9 @@ export default function Navbar() {
                 <Link
                   key={link.name}
                   href={link.href}
-                  className="flex items-center gap-1.5 whitespace-nowrap px-3.5 py-1.5 text-xs font-semibold text-walnut hover:text-burgundy hover:bg-burgundy-soft rounded-full transition-colors duration-150"
+                  className="flex items-center gap-1.5 whitespace-nowrap px-2.5 py-1.5 text-xs font-semibold text-walnut hover:text-burgundy hover:bg-burgundy-soft rounded-full transition-colors duration-150"
                 >
-                  <Icon className="w-3.5 h-3.5 text-bronze" />
+                  <Icon className="w-3.5 h-3.5 text-bronze-dark" />
                   {link.name}
                 </Link>
               );
@@ -114,7 +114,7 @@ export default function Navbar() {
                 onClick={() => setMobileMenuOpen(false)}
                 className="flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-semibold text-walnut-deep hover:bg-burgundy-soft hover:text-burgundy transition-colors"
               >
-                <Icon className="w-4 h-4 text-bronze" />
+                <Icon className="w-4 h-4 text-bronze-dark" />
                 {link.name}
               </Link>
             );

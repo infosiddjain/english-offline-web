@@ -45,7 +45,7 @@ export default async function ConversationLevelPage({ params }: { params: Promis
           hindi={`${level.hindiTitle} स्तर — अंग्रेज़ी बातचीत, हिंदी अर्थ के साथ`}
           intro={
             <>
-              {level.description} Tap 🔊 on any line to hear it, or play the whole conversation. Hide the Hindi to test
+              {level.description} Tap the speaker icon on any line to hear it, or play the whole conversation. Hide the Hindi to test
               yourself.
             </>
           }

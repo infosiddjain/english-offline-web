@@ -28,13 +28,13 @@ export default function ConceptExplorer() {
   const getCategoryIcon = (category: string) => {
     switch (category) {
       case 'Vocabulary':
-        return <BookOpen className="w-4 h-4 text-bronze" />;
+        return <BookOpen className="w-4 h-4 text-bronze-dark" />;
       case 'Grammar Rule':
         return <Lightbulb className="w-4 h-4 text-bronze-dark" />;
       case 'Spoken English':
         return <Sparkles className="w-4 h-4 text-bronze-dark" />;
       case 'Idioms':
-        return <Sparkles className="w-4 h-4 text-bronze" />;
+        return <Sparkles className="w-4 h-4 text-bronze-dark" />;
       case 'Common Errors':
         return <AlertTriangle className="w-4 h-4 text-danger" />;
       default:
@@ -48,8 +48,8 @@ export default function ConceptExplorer() {
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-12">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-bronze-soft border border-bronze/30 text-bronze text-xs font-semibold">
-            <Search className="w-3 h-3 text-bronze" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-bronze-soft border border-bronze/30 text-bronze-dark text-xs font-semibold">
+            <Search className="w-3 h-3 text-bronze-dark" />
             <span>Interactive Concept Engine Preview</span>
           </div>
           <h2 className="text-[1.75rem] leading-tight sm:text-4xl font-serif font-semibold text-walnut-deep tracking-tight">
@@ -111,10 +111,10 @@ export default function ConceptExplorer() {
         {/* Results Counter */}
         <div className="max-w-4xl mx-auto mb-6 flex items-center justify-between text-xs text-walnut/80 font-medium px-2">
           <div>
-            Showing <strong className="text-bronze">{filteredConcepts.length}</strong> preview items (from <strong className="text-walnut-deep">{appStats.totalOfflineConcepts.toLocaleString()}+</strong> total offline items in app)
+            Showing <strong className="text-bronze-dark">{filteredConcepts.length}</strong> preview items (from <strong className="text-walnut-deep">{appStats.totalOfflineConcepts.toLocaleString()}+</strong> total offline items in app)
           </div>
-          <div className="hidden sm:block text-walnut/60">
-            ⚡ Instant Offline Search • No Server Delay
+          <div className="hidden sm:block text-walnut/85">
+            Works without internet in the app
           </div>
         </div>
 
@@ -136,7 +136,7 @@ export default function ConceptExplorer() {
                       {item.category}
                     </span>
                   </div>
-                  <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-paper text-walnut/80 border border-line">
+                  <span className="text-xs font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-paper text-walnut/80 border border-line">
                     {item.level}
                   </span>
                 </div>
@@ -166,9 +166,9 @@ export default function ConceptExplorer() {
           </div>
         ) : (
           <div className="text-center py-12 bg-ivory border border-line rounded-2xl max-w-xl mx-auto">
-            <Search className="w-8 h-8 text-walnut/60 mx-auto mb-2" />
+            <Search className="w-8 h-8 text-walnut/85 mx-auto mb-2" />
             <p className="text-sm font-semibold text-walnut">No matching concepts found in preview.</p>
-            <p className="text-xs text-walnut/60 mt-1">Try searching &quot;Grammar&quot;, &quot;Articles&quot;, &quot;Concise&quot; or clear filters.</p>
+            <p className="text-xs text-walnut/85 mt-1">Try searching &quot;Grammar&quot;, &quot;Articles&quot;, &quot;Concise&quot; or clear filters.</p>
           </div>
         )}
 

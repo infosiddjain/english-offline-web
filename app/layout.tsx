@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Fraunces, Plus_Jakarta_Sans, Noto_Sans_Devanagari } from "next/font/google";
 import "./globals.css";
 import { appStats, socialLinks } from "./data/appData";
+import { SITE_URL } from './data/site';
 
 const fraunces = Fraunces({
   variable: "--font-fraunces",
@@ -24,7 +25,6 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
-const SITE_URL = "https://english-offline.vercel.app";
 const DEVELOPER_URL = appStats.portfolioUrl;
 const PLAY_STORE_APP_URL = appStats.playStoreAppUrl;
 const PLAY_STORE_DEV_URL = appStats.playStoreDevUrl;
@@ -148,7 +148,7 @@ const jsonLd = {
         "priceCurrency": "INR",
       },
       "author": { "@id": `${SITE_URL}/#developer` },
-      "image": `${SITE_URL}/logo.png`,
+      "image": `${SITE_URL}/android-chrome-512x512.png`,
       "screenshot": `${SITE_URL}/og-image.png`,
       "downloadUrl": PLAY_STORE_APP_URL,
     },

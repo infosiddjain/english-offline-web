@@ -11,8 +11,8 @@ export default function CourseLevels() {
         
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-bronze-soft border border-bronze/30 text-bronze text-xs font-semibold">
-            <Layers className="w-3.5 h-3.5 text-bronze" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-bronze-soft border border-bronze/30 text-bronze-dark text-xs font-semibold">
+            <Layers className="w-3.5 h-3.5 text-bronze-dark" />
             <span>Structured Learning Pathway</span>
           </div>
           <h2 className="text-[1.75rem] leading-tight sm:text-4xl font-serif font-semibold text-walnut-deep tracking-tight">
@@ -36,7 +36,7 @@ export default function CourseLevels() {
               <div className="space-y-4">
                 {/* Badge & Title */}
                 <div className="flex items-center justify-between">
-                  <span className="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-ivory text-bronze border border-line">
+                  <span className="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-ivory text-bronze-dark border border-line">
                     {lvl.badge}
                   </span>
                   <Award className="w-5 h-5 text-bronze-dark" />
@@ -58,7 +58,7 @@ export default function CourseLevels() {
                 {/* Modules & Exercises Count */}
                 <div className="flex items-center justify-between text-xs font-semibold py-2 px-3 bg-ivory rounded-xl border border-line text-walnut">
                   <span className="flex items-center gap-1.5">
-                    <BookOpen className="w-3.5 h-3.5 text-bronze" />
+                    <BookOpen className="w-3.5 h-3.5 text-bronze-dark" />
                     {lvl.modulesCount} Core Modules
                   </span>
                   <span className="text-success">
@@ -85,7 +85,7 @@ export default function CourseLevels() {
               {/* Bottom Card Footer */}
               <div className="pt-4 border-t border-line text-center">
                 <span className="text-xs font-semibold text-walnut/80 group-hover:text-burgundy transition-colors flex items-center justify-center gap-1">
-                  <Sparkles className="w-3.5 h-3.5 text-bronze" />
+                  <Sparkles className="w-3.5 h-3.5 text-bronze-dark" />
                   Available 100% Offline in App
                 </span>
               </div>

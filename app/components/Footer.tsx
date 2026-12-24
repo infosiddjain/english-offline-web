@@ -29,7 +29,7 @@ export default function Footer() {
               An offline-first educational application designed to make learning English fast, intuitive, and 100% accessible without internet access or data collection.
             </p>
 
-            <div className="flex items-center gap-2 text-[11px] font-semibold text-success bg-bronze-soft border border-success/30 px-3 py-1.5 rounded-lg w-fit">
+            <div className="flex items-center gap-2 text-xs font-semibold text-success bg-bronze-soft border border-success/30 px-3 py-1.5 rounded-lg w-fit">
               <ShieldCheck className="w-4 h-4" />
               <span>100% Local Privacy Guarantee</span>
             </div>
@@ -101,7 +101,7 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 className="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-paper border border-line hover:border-line text-walnut hover:text-burgundy font-semibold text-xs transition-colors"
               >
-                <Globe className="w-4 h-4 text-bronze" />
+                <Globe className="w-4 h-4 text-bronze-dark" />
                 <span>Visit Developer Portfolio</span>
                 <ExternalLink className="w-3.5 h-3.5 opacity-60" />
               </a>
@@ -111,7 +111,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom Copyright Row */}
-        <div className="pt-8 border-t border-line flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left text-walnut/60 text-[11px]">
+        <div className="pt-8 border-t border-line flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left text-walnut/85 text-xs">
           <div>
             © {new Date().getFullYear()} English Offline. Developed by{' '}
             <a

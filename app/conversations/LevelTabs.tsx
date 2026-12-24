@@ -16,7 +16,7 @@ export default function LevelTabs({ active }: { active?: ConversationLevelId }) 
             }`}
           >
             <span className="block text-sm font-bold">{level.title}</span>
-            <span className={`block text-xs font-hindi ${isActive ? 'text-bronze-soft' : 'text-walnut/70'}`}>{level.hindiTitle}</span>
+            <span className={`block text-xs font-hindi ${isActive ? 'text-bronze-soft' : 'text-walnut/85'}`}>{level.hindiTitle}</span>
           </Link>
         );
       })}

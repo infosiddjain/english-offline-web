@@ -100,7 +100,7 @@ export default function AboutPage() {
             href="/"
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-paper border border-line text-xs font-semibold text-walnut hover:text-burgundy transition-colors group"
           >
-            <ArrowLeft className="w-4 h-4 text-bronze group-hover:-translate-x-1 transition-transform" />
+            <ArrowLeft className="w-4 h-4 text-bronze-dark group-hover:-translate-x-1 transition-transform" />
             <span>Back to Home</span>
           </Link>
 
@@ -215,7 +215,7 @@ export default function AboutPage() {
             <Logo size={88} className="shrink-0 shadow-lg" />
             <div className="space-y-3 text-center sm:text-left">
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-ivory border border-line text-xs font-semibold text-walnut">
-                <Code className="w-3.5 h-3.5 text-bronze" />
+                <Code className="w-3.5 h-3.5 text-bronze-dark" />
                 <span>Developed by {appStats.developerName}</span>
               </div>
               <h2 className="font-serif text-2xl sm:text-3xl font-semibold text-walnut-deep">
@@ -243,7 +243,7 @@ export default function AboutPage() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-ivory border border-line text-walnut-deep hover:text-burgundy text-xs font-semibold transition-colors"
                 >
-                  <Globe className="w-4 h-4 text-bronze" />
+                  <Globe className="w-4 h-4 text-bronze-dark" />
                   <span>Portfolio</span>
                   <ExternalLink className="w-3.5 h-3.5 opacity-60" />
                 </a>

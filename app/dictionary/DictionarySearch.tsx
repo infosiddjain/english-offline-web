@@ -37,10 +37,10 @@ function WordCard({ w, onSearch }: { w: DictionaryWord; onSearch: (q: string) =>
         <h3 className="text-2xl font-bold text-walnut-deep tracking-tight">{w.word}</h3>
         <SpeakButton text={w.word} label="Listen" />
         <SpeakButton text={w.word} slow label="Slow" />
-        <span className="text-[11px] font-bold bg-bronze-soft text-bronze-dark border border-bronze/30 px-2 py-0.5 rounded-full uppercase tracking-wider">
+        <span className="text-xs font-bold bg-bronze-soft text-bronze-dark border border-bronze/30 px-2 py-0.5 rounded-full uppercase tracking-wider">
           {w.type}
         </span>
-        <span className="text-[11px] font-semibold text-walnut/70">{w.level}</span>
+        <span className="text-xs font-semibold text-walnut/85">{w.level}</span>
       </div>
 
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
@@ -91,12 +91,12 @@ function SentenceRow({ s }: { s: TranslationSentence }) {
   return (
     <li className="rounded-2xl border border-line bg-paper p-4 grid gap-2 sm:grid-cols-2 sm:gap-6">
       <div className="flex items-start gap-2">
-        <span className="text-[10px] font-bold uppercase tracking-wider text-walnut/60 pt-1 w-5 shrink-0">EN</span>
+        <span className="text-xs font-bold uppercase tracking-wider text-walnut/85 pt-1 w-5 shrink-0">EN</span>
         <p className="flex-1 text-walnut-deep font-medium">{s.english}</p>
         <SpeakButton text={s.english} />
       </div>
       <div className="flex items-start gap-2 sm:border-l sm:border-line sm:pl-6">
-        <span className="text-[10px] font-bold uppercase tracking-wider text-walnut/60 pt-1 w-5 shrink-0">HI</span>
+        <span className="text-xs font-bold uppercase tracking-wider text-walnut/85 pt-1 w-5 shrink-0">HI</span>
         <p className="flex-1 font-hindi text-bronze-dark font-semibold">{s.hindi}</p>
         <SpeakButton text={s.hindi} lang="hi" />
       </div>
@@ -137,11 +137,11 @@ export default function DictionarySearch() {
       {/* Search box */}
       <div className="rounded-3xl border border-line bg-paper p-4 sm:p-6 shadow-lg space-y-3">
         <label htmlFor="dictionary-search" className="flex items-center gap-2 text-sm font-bold text-walnut-deep">
-          <ArrowRightLeft className="w-4 h-4 text-bronze" />
+          <ArrowRightLeft className="w-4 h-4 text-bronze-dark" />
           Type an English or Hindi word · अंग्रेज़ी या हिंदी शब्द लिखें
         </label>
         <div className="relative">
-          <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-bronze pointer-events-none" />
+          <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-bronze-dark pointer-events-none" />
           <input
             id="dictionary-search"
             type="search"

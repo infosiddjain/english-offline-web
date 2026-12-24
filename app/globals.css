@@ -9,7 +9,9 @@
   --color-burgundy-dark: #4e1520;
   --color-burgundy-soft: #f3e4e2;
   --color-bronze: #b67a4a;
-  --color-bronze-dark: #8f5b33;
+  --color-bronze-dark: #7f4e29;
+  /* Bronze that stays readable on burgundy */
+  --color-bronze-light: #ebc19c;
   --color-bronze-soft: #f3e3d3;
   --color-ivory: #f8f4ec;
   --color-ivory-deep: #f1e9de;
@@ -18,9 +20,9 @@
   --color-walnut-deep: #2b1d18;
   --color-stone: #b8aaa0;
   --color-line: #e6dcd0;
-  --color-success: #3f7d58;
+  --color-success: #2f6a47;
   --color-success-soft: #e7f1e9;
-  --color-danger: #b3402f;
+  --color-danger: #a23626;
   --color-danger-soft: #f8e5e0;
 
   --font-sans: var(--font-jakarta), var(--font-devanagari), ui-sans-serif, system-ui, sans-serif;
@@ -35,6 +37,11 @@ html {
 body {
   background: var(--color-ivory);
   color: var(--color-walnut-deep);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-bronze-dark);
+  outline-offset: 2px;
 }
 
 ::selection {
@@ -58,7 +65,12 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .animate-rise {
-    animation: none;
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

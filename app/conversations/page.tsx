@@ -35,7 +35,7 @@ export default function ConversationsPage() {
             >
               <div className="flex items-center justify-between mb-3">
                 <span className="text-xs font-bold uppercase tracking-wider text-bronze-dark">Level {i + 1}</span>
-                <ArrowRight className="w-5 h-5 text-bronze group-hover:translate-x-1 transition-transform" />
+                <ArrowRight className="w-5 h-5 text-bronze-dark group-hover:translate-x-1 transition-transform" />
               </div>
               <h2 className="font-serif text-2xl font-semibold text-walnut-deep group-hover:text-burgundy transition-colors">
                 {level.title} <span className="font-hindi text-lg text-bronze-dark">· {level.hindiTitle}</span>
@@ -45,7 +45,7 @@ export default function ConversationsPage() {
               <ul className="mt-4 space-y-1.5">
                 {level.conversations.map((c) => (
                   <li key={c.id} className="flex items-center gap-2 text-sm text-walnut-deep">
-                    <MessageCircle className="w-3.5 h-3.5 text-bronze shrink-0" />
+                    <MessageCircle className="w-3.5 h-3.5 text-bronze-dark shrink-0" />
                     {c.title}
                   </li>
                 ))}

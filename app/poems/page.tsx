@@ -37,7 +37,7 @@ function PoemCard({ poem }: { poem: Poem }) {
           </p>
         </div>
         <div className="flex items-center gap-2">
-          <span className={`text-[11px] font-bold uppercase tracking-wider border px-2 py-0.5 rounded-full ${LEVEL_STYLES[poem.level]}`}>
+          <span className={`text-xs font-bold uppercase tracking-wider border px-2 py-0.5 rounded-full ${LEVEL_STYLES[poem.level]}`}>
             {poem.level}
           </span>
           <SpeakButton text={fullText} lang={original} label="Listen to poem" size="md" />

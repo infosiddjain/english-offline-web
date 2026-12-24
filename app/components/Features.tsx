@@ -9,7 +9,7 @@ export default function Features() {
   const featureList = [
     {
       icon: WifiOff,
-      color: 'text-bronze',
+      color: 'text-bronze-dark',
       bg: 'bg-bronze-soft border-bronze/30',
       title: '100% Offline Engine',
       description: 'Zero Wi-Fi or mobile data needed. Access every grammar rule, vocabulary word and exercise anywhere—even in remote areas or flight mode.',
@@ -26,18 +26,18 @@ export default function Features() {
       color: 'text-bronze-dark',
       bg: 'bg-bronze-soft border-bronze/30',
       title: 'Daily Streak & Practice Habits',
-      description: 'Built-in streak tracking motivates you to complete 10 daily exercises, ensuring consistent long-term memory retention.',
+      description: 'One word, one lesson and a 60-second quiz each day, with a streak and an optional 8 AM reminder.',
     },
     {
       icon: BookOpen,
-      color: 'text-bronze',
+      color: 'text-bronze-dark',
       bg: 'bg-bronze-soft border-bronze/30',
       title: 'Bilingual Context & Hindi Meanings',
       description: 'Designed specifically for learners in India with authentic Hindi meanings, phonetic guides, and localized sentence examples.',
     },
     {
       icon: Sparkles,
-      color: 'text-bronze',
+      color: 'text-bronze-dark',
       bg: 'bg-bronze-soft border-bronze/30',
       title: `${appStats.totalOfflineConcepts}+ Concept Library`,
       description: 'Comprehensive repository of Definite/Indefinite Articles, Perfect Tenses, Prepositions, Modal Verbs, Idioms, and Common Error fixes.',

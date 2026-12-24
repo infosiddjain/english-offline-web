@@ -8,7 +8,7 @@ import TenseGame from './TenseGame';
 const FORMULA_ROWS = [
   { key: 'positive', label: 'Positive', icon: PlusCircle, color: 'text-success' },
   { key: 'negative', label: 'Negative', icon: MinusCircle, color: 'text-danger' },
-  { key: 'question', label: 'Question', icon: HelpCircle, color: 'text-bronze' },
+  { key: 'question', label: 'Question', icon: HelpCircle, color: 'text-bronze-dark' },
 ] as const;
 
 export default function LearnHindi() {
@@ -61,7 +61,7 @@ export default function LearnHindi() {
                     className={`rounded-xl py-2.5 transition-colors ${active ? 'bg-burgundy text-ivory shadow-md' : 'text-walnut hover:bg-paper'}`}
                   >
                     <span className="block text-xs sm:text-sm font-bold">{g.title.replace(' Tense', '')}</span>
-                    <span className={`block text-[11px] sm:text-xs font-hindi leading-tight ${active ? 'text-bronze-soft' : 'text-walnut/70'}`}>{g.hindiTitle}</span>
+                    <span className={`block text-xs sm:text-xs font-hindi leading-tight ${active ? 'text-bronze-soft' : 'text-walnut/85'}`}>{g.hindiTitle}</span>
                   </button>
                 );
               })}
@@ -92,7 +92,7 @@ export default function LearnHindi() {
                           {t.anchor.en} — <span className="font-hindi">{t.anchor.hi}</span>
                         </span>
                       </span>
-                      <ChevronDown className={`w-5 h-5 text-walnut/60 shrink-0 transition-transform ${open ? 'rotate-180' : ''}`} />
+                      <ChevronDown className={`w-5 h-5 text-walnut/85 shrink-0 transition-transform ${open ? 'rotate-180' : ''}`} />
                     </button>
 
                     {open && (
@@ -108,7 +108,7 @@ export default function LearnHindi() {
                           {FORMULA_ROWS.map(({ key, label, icon: Icon, color }) => (
                             <div key={key} className="flex flex-wrap items-center gap-x-3 gap-y-1 px-3 py-2.5 bg-ivory/50">
                               <Icon className={`w-4 h-4 shrink-0 ${color}`} />
-                              <span className="text-[11px] uppercase tracking-wider text-walnut/70 w-16 shrink-0">{label}</span>
+                              <span className="text-xs uppercase tracking-wider text-walnut/85 w-16 shrink-0">{label}</span>
                               <span className="min-w-0 basis-full sm:basis-auto sm:flex-1 text-sm font-semibold text-walnut-deep break-words">{t.formula[key]}</span>
                             </div>
                           ))}
@@ -168,7 +168,7 @@ export default function LearnHindi() {
                       <span className="block font-bold text-walnut-deep">{c.title}</span>
                       <span className="block text-sm text-bronze-dark font-hindi">{c.hindiTitle}</span>
                     </span>
-                    <ChevronDown className={`w-5 h-5 text-walnut/60 shrink-0 transition-transform ${open ? 'rotate-180' : ''}`} />
+                    <ChevronDown className={`w-5 h-5 text-walnut/85 shrink-0 transition-transform ${open ? 'rotate-180' : ''}`} />
                   </button>
                   {open && (
                     <div className="px-3 sm:px-4 pb-5 border-t border-line pt-4 space-y-4">

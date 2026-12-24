@@ -47,7 +47,7 @@ export default function TenseGame() {
       <div className="flex items-center justify-between gap-3">
         <div className="flex items-center gap-3">
           <span className="w-10 h-10 sm:w-11 sm:h-11 shrink-0 rounded-2xl bg-ivory/10 flex items-center justify-center">
-            <Gamepad2 className="w-5 h-5 text-bronze" />
+            <Gamepad2 className="w-5 h-5 text-bronze-light" />
           </span>
           <div>
             <h3 className="font-serif text-xl font-semibold">Tense Challenge</h3>
@@ -75,7 +75,7 @@ export default function TenseGame() {
           <ul className="space-y-2 text-sm">
             {['Identify the tense', 'Hindi → English translation', 'Hindi ending clue'].map((t) => (
               <li key={t} className="flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-bronze" /> {t}
+                <CheckCircle2 className="w-4 h-4 text-bronze-light" /> {t}
               </li>
             ))}
           </ul>
@@ -97,7 +97,7 @@ export default function TenseGame() {
               style={{ width: `${((index + (selected ? 1 : 0)) / questions.length) * 100}%` }}
             />
           </div>
-          <p className="mt-2 text-[11px] uppercase tracking-wider text-ivory/60">
+          <p className="mt-2 text-xs uppercase tracking-wider text-ivory/60">
             Question {index + 1} / {questions.length}
           </p>
 
@@ -159,7 +159,7 @@ export default function TenseGame() {
       {/* Result */}
       {finished && (
         <div className="mt-6 text-center space-y-3 animate-rise">
-          <Trophy className="w-12 h-12 text-bronze mx-auto" />
+          <Trophy className="w-12 h-12 text-bronze-light mx-auto" />
           <p className="font-serif text-4xl font-bold">
             {score} / {questions.length}
           </p>

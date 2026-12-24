@@ -74,7 +74,7 @@ export default function SpeakButton({ text, lang = 'en', slow = false, label, si
   };
 
   const ariaLabel = `${speaking ? 'Stop' : 'Listen to'} ${slow ? 'slow ' : ''}${lang === 'hi' ? 'Hindi' : 'English'}: ${text}`;
-  const sizing = size === 'md' ? 'px-3 py-1.5 text-xs gap-1.5' : label ? 'px-2.5 py-1 text-[11px] gap-1' : 'p-1.5';
+  const sizing = size === 'md' ? 'px-3 py-1.5 text-xs gap-1.5' : label ? 'px-2.5 py-1 text-xs gap-1' : 'p-1.5';
   const iconSize = size === 'md' ? 'w-4 h-4' : 'w-3.5 h-3.5';
 
   return (

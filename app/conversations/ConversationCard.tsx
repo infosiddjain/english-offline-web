@@ -70,7 +70,7 @@ export default function ConversationCard({ conversation }: { conversation: Conve
             aria-pressed={!showHindi}
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold text-walnut-deep bg-paper border border-line hover:border-burgundy/40 transition-colors"
           >
-            {showHindi ? <EyeOff className="w-3.5 h-3.5 text-bronze" /> : <Eye className="w-3.5 h-3.5 text-bronze" />}
+            {showHindi ? <EyeOff className="w-3.5 h-3.5 text-bronze-dark" /> : <Eye className="w-3.5 h-3.5 text-bronze-dark" />}
             {showHindi ? 'Hide Hindi (practice mode)' : 'Show Hindi'}
           </button>
         </div>
@@ -91,7 +91,7 @@ export default function ConversationCard({ conversation }: { conversation: Conve
                       : 'border-line bg-ivory'
                 }`}
               >
-                <p className="text-[11px] font-bold uppercase tracking-wider text-walnut/70 mb-1">{line.speaker}</p>
+                <p className="text-xs font-bold uppercase tracking-wider text-walnut/85 mb-1">{line.speaker}</p>
                 <div className="flex items-start gap-2">
                   <p className="flex-1 text-walnut-deep font-medium leading-relaxed">{line.en}</p>
                   <SpeakButton text={line.en} />

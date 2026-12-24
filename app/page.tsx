@@ -1,7 +1,7 @@
 import React from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
-import WordOfTheDay from './components/WordOfTheDay';
+import DailyPractice from './components/DailyPractice';
 import ExploreMore from './components/ExploreMore';
 import LearnHindi from './components/LearnHindi';
 import ConceptExplorer from './components/ConceptExplorer';
@@ -19,14 +19,14 @@ export default function Home() {
       {/* Hero Section */}
       <Hero />
 
+      {/* Word of the day and 60-second quiz */}
+      <DailyPractice />
+
       {/* Dictionary, conversations and poems */}
       <ExploreMore />
 
       {/* English → Hindi tense & grammar notes with the tense game */}
       <LearnHindi />
-
-      {/* Interactive Word of the Day Feature */}
-      <WordOfTheDay />
 
       {/* Core Features Overview */}
       <Features />
