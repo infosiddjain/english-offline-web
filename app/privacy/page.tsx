@@ -15,11 +15,15 @@ export const metadata: Metadata = {
 const APP_SECTIONS = [
   {
     title: 'What we collect',
-    text: 'Nothing. The app has no account, ads, analytics or tracking. It does not have Android’s internet permission, so it cannot send your data anywhere.',
+    text: 'Nothing. The app has no account, ads, analytics or tracking. It does not have Android’s internet permission, so the app itself cannot send your data anywhere.',
   },
   {
     title: 'What stays on your phone',
-    text: 'Lesson scores, streak, practice days, learned notes, your theme and reminder choices, and simple counters (first-open date, number of sessions, whether the app crashed, and when a Play rating card was last requested). Reset Progress in Settings clears your scores, streak and notes. Clearing the app’s data or uninstalling it removes everything. It is not backed up to the cloud.',
+    text: 'Lesson scores, streak, practice days, learned notes, Fluent reading scores, the words you got wrong, texts you paste, your theme and reminder choices, and simple counters (first-open date, number of sessions, whether the app crashed, and when a Play rating card was last requested). Reset Progress in Settings clears your scores, streak, notes and wrong words. Texts you paste can be deleted on the Fluent screen. Clearing the app’s data or uninstalling it removes everything. It is not backed up to the cloud.',
+  },
+  {
+    title: 'Microphone',
+    text: 'Used only in Fluent reading, after you tap Start speaking and allow it. Your phone’s speech service turns your voice into text so the app can check each word. The app asks it to work offline. If your phone has no offline English, the app asks you first before using the service online; your voice then goes to that service’s provider, usually Google, under its own privacy policy. We never receive or store your voice. You can also read without the microphone.',
   },
   {
     title: 'Daily reminder',
@@ -81,7 +85,7 @@ export default function PrivacyPage() {
         <PageHeader
           eyebrow="Updated 28 December 2026"
           title="Privacy Policy"
-          hindi="आपका data आपके phone में ही रहता है"
+          hindi="हम आपका कोई data बेचते या track नहीं करते"
           intro="This policy covers the English Offline Android app and this website."
         />
 
