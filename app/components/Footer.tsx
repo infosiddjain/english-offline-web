@@ -51,6 +51,9 @@ export default function Footer() {
                 <Link href="/about" className="hover:text-burgundy transition-colors">About Us</Link>
               </li>
               <li>
+                <Link href="/fluent" className="hover:text-burgundy transition-colors">Fluent Reading Practice</Link>
+              </li>
+              <li>
                 <Link href="/dictionary" className="hover:text-burgundy transition-colors">English ↔ Hindi Dictionary</Link>
               </li>
               <li>

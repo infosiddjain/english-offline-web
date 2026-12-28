@@ -12,6 +12,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       images: [`${SITE_URL}/og-image.png`],
     },
     {
+      url: `${SITE_URL}/fluent`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.9,
+    },
+    {
       url: `${SITE_URL}/dictionary`,
       lastModified: new Date(),
       changeFrequency: 'monthly',

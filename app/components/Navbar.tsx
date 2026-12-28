@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Menu, X, ShieldCheck, Download, Layers, GraduationCap, Mail, Languages, MessageCircle, Feather, Info } from 'lucide-react';
+import { Menu, X, ShieldCheck, Download, Layers, GraduationCap, Mail, Languages, MessageCircle, Feather, Info, MonitorPlay } from 'lucide-react';
 import { appStats } from '../data/appData';
 import Logo from './Logo';
 
@@ -21,6 +21,7 @@ export default function Navbar() {
 
   const navLinks = [
     { name: 'Learn in Hindi', href: '/#learn', icon: GraduationCap },
+    { name: 'Fluent', href: '/fluent', icon: MonitorPlay },
     { name: 'Dictionary', href: '/dictionary', icon: Languages },
     { name: 'Conversations', href: '/conversations', icon: MessageCircle },
     { name: 'Poems', href: '/poems', icon: Feather },
@@ -57,7 +58,7 @@ export default function Navbar() {
                 <Link
                   key={link.name}
                   href={link.href}
-                  className="flex items-center gap-1.5 whitespace-nowrap px-2.5 py-1.5 text-xs font-semibold text-walnut hover:text-burgundy hover:bg-burgundy-soft rounded-full transition-colors duration-150"
+                  className="flex items-center gap-1.5 whitespace-nowrap px-2 py-1.5 text-xs font-semibold text-walnut hover:text-burgundy hover:bg-burgundy-soft rounded-full transition-colors duration-150"
                 >
                   <Icon className="w-3.5 h-3.5 text-bronze-dark" />
                   {link.name}

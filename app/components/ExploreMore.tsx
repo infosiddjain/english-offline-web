@@ -1,13 +1,21 @@
 import React from 'react';
 import Link from 'next/link';
-import { ArrowRight, Languages, MessageCircle, Feather } from 'lucide-react';
+import { ArrowRight, Languages, MessageCircle, Feather, MonitorPlay } from 'lucide-react';
 import { dictionaryWords, translationSentences } from '../data/dictionary';
 import { conversationLevels } from '../data/conversations';
 import { poems } from '../data/poems';
+import { readings } from '../data/readings';
 
 const conversationCount = conversationLevels.reduce((n, l) => n + l.conversations.length, 0);
 
 const CARDS = [
+  {
+    href: '/fluent',
+    icon: MonitorPlay,
+    title: 'Fluent Reading Board',
+    hindi: 'बोलकर पढ़ें, अपना score देखें',
+    text: `Read ${readings.length} texts, or your own, aloud from a TV-style board. Each word turns green or red as you speak.`,
+  },
   {
     href: '/dictionary',
     icon: Languages,
@@ -41,7 +49,7 @@ export default function ExploreMore() {
           </h2>
           <p className="font-hindi text-lg text-bronze-dark font-semibold">सुनें, पढ़ें और समझें — हिंदी में</p>
         </div>
-        <div className="grid gap-4 md:grid-cols-3">
+        <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
           {CARDS.map(({ href, icon: Icon, title, hindi, text }) => (
             <Link
               key={href}

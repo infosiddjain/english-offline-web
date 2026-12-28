@@ -45,6 +45,10 @@ const WEB_SECTIONS = [
     text: 'Your daily quiz streak is saved in your own browser (local storage). It is not sent to us. Clearing site data removes it.',
   },
   {
+    title: 'Fluent reading board',
+    text: 'When you start a reading with the microphone, your browser’s speech recognition turns your voice into text. Some browsers, including Chrome, send the audio to their own provider to do this. We do not receive or store your voice. The no-mic mode does not use the microphone. Texts you paste, your reading scores and the words you got wrong are saved in your own browser (local storage) and are not sent to us. You can delete them on the page.',
+  },
+  {
     title: 'Cookies and tracking',
     text: 'The website sets no advertising or analytics cookies. Our hosting provider, Vercel, processes standard request data such as IP addresses to deliver and protect the site.',
   },
@@ -75,7 +79,7 @@ export default function PrivacyPage() {
 
       <main className="flex-grow pt-28 pb-20 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto w-full">
         <PageHeader
-          eyebrow="Updated 24 December 2026"
+          eyebrow="Updated 28 December 2026"
           title="Privacy Policy"
           hindi="आपका data आपके phone में ही रहता है"
           intro="This policy covers the English Offline Android app and this website."
